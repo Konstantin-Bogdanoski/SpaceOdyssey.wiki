@@ -1,0 +1,25 @@
+Тим кој работеше на проектот:
+
+***
+
+Константин Богданоски, 161048
+
+⚙️ [git.com/Konstantin-Bogdanoski](github.com/Konstantin-Bogdanoski)
+
+✉️ [konstantin.b@live.com](mailto:konstantin.b@live.com?Subject=SpaceOdyssey)
+
+***
+
+Бојан Јованоски, 161057
+
+⚙️ [git.com/Bojan-Jovanoski](github.com/Bojan-Jovanoski)
+
+✉️ [b.jovanoski@outlook.com](mailto:b.jovanoski@outlook.com?Subject=SpaceOdyssey)
+
+***
+
+Владимир Блажески, 161010
+
+⚙️ [git.com/Vladimir-Blazeski](https://github.com/howard06)
+
+✉️ [vladimirblazheski11s@gmail.com](mailto:vladimirblazheski11s@gmail.com?Subject=SpaceOdyssey)
