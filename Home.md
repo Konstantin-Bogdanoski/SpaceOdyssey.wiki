@@ -9,3 +9,5 @@ Space Odyssey претставува едноставна 2D игра/аплик
 Светот е во опасност, **вие** сте тие кои се одбрани меѓу најдобрите за да одите на тајна мисија да го уништите главниот брод, пред да стигнат до вашиот дом. 
 
 _TO BE CONTINUED_
+
+![Main Menu](https://github.com/Konstantin-Bogdanoski/VP_Project_2019/blob/master/Screenshots/MainMenu.png)
