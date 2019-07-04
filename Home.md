@@ -24,11 +24,11 @@ Space Odyssey претставува едноставна 2D игра/аплик
 ## Ниво 2
 Се наоѓате во метеорски појас, односно голем број на метеори и астероиди се движат кон ваша насока, избегнете ги, преживејте и соочете се со последниот предизвик од оваа мала игра.
 
-![Level 2](TBA)
+![Level 2](https://github.com/Konstantin-Bogdanoski/VP_Project_2019/blob/master/Screenshots/Level2.png)
 
 ## Ниво 3
 Стигнавте до последниот предизвик, време е да го уништите главниот брод и да ја спасите вашата планета. Само неколку чекори ве делат од победа.
 
-![Level 3](TBA)
+![Level 3](https://github.com/Konstantin-Bogdanoski/VP_Project_2019/blob/master/Screenshots/Level3.png)
 
 ***
