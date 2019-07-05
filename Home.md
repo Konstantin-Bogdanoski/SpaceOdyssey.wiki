@@ -4,7 +4,7 @@ Space Odyssey претставува едноставна 2D игра/аплик
 
 Целта на оваа игра, е играчот да ги победи напаѓачките сили и да ги избегнува космичките објекти, додека не стигне до главниот непријател, кој се крие зад неколку бранови од своите летала. Играта е едноставна, а во ова _repository_ се наоѓа и извршна верзија од истата (_.exe_) и можете да ја испробате во целосната нејзина слава.
 
-Извршна верзија од играта (.exe): [Space Odyssey](https://github.com/Konstantin-Bogdanoski/VP_Project_2019/tree/master/Executable/VP_Project.exe)
+Извршна верзија од играта (.exe): [Space Odyssey](https://github.com/Konstantin-Bogdanoski/VP_Project_2019/raw/master/Executable/VP_Project.exe)
 
 ***
 # Приказна
