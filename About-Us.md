@@ -6,6 +6,8 @@
 
 ⚙️ [git.com/Konstantin-Bogdanoski](github.com/Konstantin-Bogdanoski)
 
+☑️ [in/Konstantin-Bogdanoski](https://www.linkedin.com/in/konstantin-bogdanoski/)
+
 ✉️ [konstantin.b@live.com](mailto:konstantin.b@live.com?Subject=SpaceOdyssey)
 
 ***
