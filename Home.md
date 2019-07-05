@@ -32,3 +32,69 @@ Space Odyssey претставува едноставна 2D игра/аплик
 ![Level 3](https://github.com/Konstantin-Bogdanoski/VP_Project_2019/blob/master/Screenshots/Level3.png)
 
 ***
+
+# Документација
+## Имплементација
+За да ја постигнеме посакуваната функционалност, се потпревме на веќе познатите податочни структури и техники кои ги научивме на ФИНКИ. Со користење на колекции (`List`, `Array`, итн) ние успеавме оптимално да ја користиме достапната меморија. 
+
+Друг предизвик со кој се соочивме беа hit boxes од леталата, односно _невидливите_ граници кои служат да не‘ информираат дека соодветното летало/метеор било погодено од проектил или погодено од метеор. (_во продолжение можете и да го видите примерот_)
+## Пример
+### Hit Box
+За да ги претставиме соодветните граници, користиме `Rectangle` кој ни ја нуди методата `.IntersectsWith(Rectangle r)`, а таа ни кажува дали имаме пресек помеѓу тие правоаголници.
+```c#
+foreach (HeroBullet bullet in Hero.bullets)
+                {
+                    foreach (Enemy enemy in Enemies)
+                    {
+                        Rectangle b = new Rectangle(bullet.Location.X, bullet.Location.Y, bullet.BulletImg.Width, bullet.BulletImg.Height);
+                        Rectangle h = new Rectangle(enemy.Location.X, enemy.Location.Y, 37, 35);
+                        if (b.IntersectsWith(h))
+                        {
+                            bullet.Hit = true;
+                            enemy.Health -= 50;
+                        }
+                    }
+                    for (int i = 0; i < Enemies.Count; i++)
+                        if (Enemies.ElementAt(i).Health <= 0)
+                            Enemies.RemoveAt(i);
+                }
+```
+По голем број пати на _trial and error_ успеавме да најдеме солидна претстава на нашите космички објекти.
+Кратко објаснување за кодот:
+
+Бидејќи нашиот херој се соочува со повеќе непријатели, ние мораме да провериме за секој од нив дали имаме колизија. Затоа преку `foreach`c# ние ги изминуваме сите непријатели и ги добиваме нивните граници. По добивањето на границата, ние мораме да ја исцртаме и границата на проектилите од нашиот херој. Тоа го правиме со 
+```c#
+Rectangle b = new Rectangle(bullet.Location.X, bullet.Location.Y, bullet.BulletImg.Width, bullet.BulletImg.Height);
+```
+и тоа го правиме за секој проектил од нашиот Херој. Откако ги имаме добиено правоаголниците - границите, правиме едноставна проверка со `Rectangle.IntersectsWith(Rectangle)` и знаеме дали имаме колизија или не. Доколку имаме колизија, проектилот се губи - бидејќи го погоди непријателот, а непријателот прима соодветна штета од проектилот. 
+
+### Serializable
+Бидејќи сакаме нашата игра да можеме да ја зачуваме и отвориме (`Save & Load`) ние мораме да овозможиме серијализација на секој објект од нашата игра (`Hero`,`Enemy`,`Boss`,`HeroBullet`,`Bullet`), а тоа и го правиме преку:
+```c#
+namespace VP_Project
+{
+    [Serializable]
+    public class Game
+    {
+```
+
+### Custom методи
+Предефинираните методи од Visual Studio 2017 не беа доволни за да ги добиеме потребните функционалности, па моравме да креираме наши. 
+
+Пример:
+```c#
+private void OnTimedEvent(Object source, ElapsedEventArgs e)
+{
+        this.Shoot();
+}
+public void Shoot()
+{
+        this.Bullets.Add(new Bullet(this.Location));
+}
+```
+Овие методи служат за непријателите да можат на одреден интервал да пукаат проектил кон Херојот.
+
+Целосната имплементација се наоѓа во ова git repository. Чувствувајте се слободни и споделувајте го доколку сакате и мислите дека може да помогне и да усреќи некоја душа.
+
+Апликацијата е open source со *GNU* лиценца.
+Подетални информации можете да најдете во [GNU Public Licence](https://github.com/Konstantin-Bogdanoski/VP_Project_2019/blob/master/LICENSE)
