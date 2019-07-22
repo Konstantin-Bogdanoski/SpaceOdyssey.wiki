@@ -1,8 +1,10 @@
 Тим кој работеше на проектот:
+> The team:
 
 ***
 
 Константин Богданоски, 161048
+> Konstantin Bogdanoski
 
 ⚙️ [git.com/Konstantin-Bogdanoski](github.com/Konstantin-Bogdanoski)
 
@@ -13,6 +15,7 @@
 ***
 
 Бојан Јованоски, 161057
+> Bojan Jovanoski
 
 ⚙️ [git.com/Bojan-Jovanoski](github.com/Bojan-Jovanoski)
 
@@ -21,6 +24,7 @@
 ***
 
 Владимир Блажески, 161010
+> Vladimir Blazheski
 
 ⚙️ [git.com/Vladimir-Blazeski](https://github.com/howard06)
 
