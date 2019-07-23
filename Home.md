@@ -1,6 +1,6 @@
 Space Odyssey претставува едноставна 2D игра/апликација која е развиена како семинарска задача - проект, по предметот Визуелно Програмирање, 2019 година, на Факултетот за Информатички Науки и Компјутерско Инженерство (_ФИНКИ_) од страна на Константин Богданоски, Бојан Јованоски и Владимир Блажески.
 
-> Space Odyssey is a simple 2D application/game which was developed as a seminar task for the subject Visual Programming, 2019, at the Faculty of Computer Science and Engineering in Skopje, North Macedonia, by Konstantin Bogdanoski, Bojan Jovanoski and Vladimir Blazheski.
+> Space Odyssey is a simple 2D application/game which was developed as a seminar task for the subject Visual Programming, 2019, at the Faculty of Computer Science and Engineering in Skopje, Macedonia, by Konstantin Bogdanoski, Bojan Jovanoski and Vladimir Blazheski.
 
 ***
 
