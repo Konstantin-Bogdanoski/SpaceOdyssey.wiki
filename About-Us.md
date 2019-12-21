@@ -6,7 +6,7 @@
 Константин Богданоски, 161048
 > Konstantin Bogdanoski
 
-⚙️ [git.com/Konstantin-Bogdanoski](github.com/Konstantin-Bogdanoski)
+⚙️ [git.com/Konstantin-Bogdanoski](https://github.com/Konstantin-Bogdanoski)
 
 ☑️ [in/Konstantin-Bogdanoski](https://www.linkedin.com/in/konstantin-bogdanoski/)
 
@@ -17,7 +17,7 @@
 Бојан Јованоски, 161057
 > Bojan Jovanoski
 
-⚙️ [git.com/Bojan-Jovanoski](github.com/Bojan-Jovanoski)
+⚙️ [git.com/Bojan-Jovanoski](https://github.com/Bojan-Jovanoski)
 
 ✉️ [b.jovanoski@outlook.com](mailto:b.jovanoski@outlook.com?Subject=SpaceOdyssey)
 
